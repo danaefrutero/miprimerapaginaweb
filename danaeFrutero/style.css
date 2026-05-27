@@ -1,0 +1,100 @@
+header{ 
+    background-color: burlywood;
+    color: brown;
+    text-align: center;
+    padding: 30px 20px;
+    border-bottom: 3px solid brown ;
+}
+
+header .logo{
+    max-height: 300px;
+    margin-bottom: 5px;
+    display:block;
+    margin-left: auto;
+    margin-right: auto;
+
+}
+
+header h1{
+    letter-spacing: 5px;
+    font-size: 5rem;
+    margin:0;
+    text-transform: uppercase;
+}
+
+header p{
+    color: black;
+    font-style: normal;
+    font-size: 3rem;
+    margin-top: 5 px;
+}
+
+
+body{
+    background-color: burlywood !important;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 2.5;
+}
+
+main{
+    max-width: 2000px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+section{
+    background-color: rgba(43, 226, 86, 0.303);
+    padding: 25px;
+    margin-bottom: 30px;
+    border-radius: 8px;
+    border-left: 5px solid brown;
+    box-shadow: 0px 4px black(0,0,0,0.7);
+    overflow: hidden;
+}
+
+section h2{
+    color: black;
+    margin-top: 0;
+    border-bottom: 1px solid black;
+    padding-bottom: 10px;
+}
+section p{
+    color: black;
+    font-size: 2.5rem;
+}
+
+section img{
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border: 2px solid brown;
+    border-radius: 4px;
+}
+
+#carouselExample{
+    margin: 0 auto;
+    max-width: 20%;
+}
+
+
+footer{
+    text-align: center;
+    padding: 20px;
+    background-color: cornflowerblue
+    color black;
+    font-size: 2rem;
+    border-top: 1px solid brown;
+    margin-top: 20px;
+}
+
+footer ul{
+list-style-type: none;
+color: chocolate;
+padding-left: 20px;
+}
+footer ul li{
+    margin-bottom: 10px;
+}
